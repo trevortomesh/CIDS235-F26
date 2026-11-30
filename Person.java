@@ -1,27 +1,30 @@
 public class Person {
-    private Person supervisor;
-    private Name name;
-
-    Person(String name){
-        this.name = new Name(name);
-        this.supervisor = null; 
+    public Person(){
+        System.out.println("(4) Performs Person's Tasks");
     }
+    // private Person supervisor;
+    // private Name name;
 
-    public String getName(){
-        return name.getName();
-    }
+    // Person(String name){
+    //     this.name = new Name(name);
+    //     this.supervisor = null; 
+    // }
 
-    public void setSupervisor(Person s){
-        supervisor = s; 
-    }
+    // public String getName(){
+    //     return name.getName();
+    // }
 
-    public String getSupervisor(){
-        if(supervisor != null){
-            return supervisor.getName();
-        }
-        else{
-            return "No supervisor found!";
-        }
-    }
+    // public void setSupervisor(Person s){
+    //     supervisor = s; 
+    // }
+
+    // public String getSupervisor(){
+    //     if(supervisor != null){
+    //         return supervisor.getName();
+    //     }
+    //     else{
+    //         return "No supervisor found!";
+    //     }
+    // }
 
 }

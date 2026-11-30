@@ -13,9 +13,9 @@ public class Circle extends GeometricObject{
     }
 
     public Circle(double radius, String color, boolean filled){
+        super(color, filled);
         this.radius = radius;
-        setColor(color);
-        setFilled(filled);
+        
         numberOfObjects++;
     }
 
@@ -41,8 +41,12 @@ public class Circle extends GeometricObject{
     }
 
     public void printCircle(){
-        System.out.println("The circle is created " + getDateCreated() + 
+        System.out.println("The circle is created " + super.getDateCreated() + 
             " and the radius is " + radius);
+    }
+
+    public String toString(){
+        return "\nradius is " + radius;
     }
 
 }

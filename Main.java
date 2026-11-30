@@ -3,19 +3,22 @@
 public class Main {
     public static void main(String[] args) {
 
+        Circle circl = new Circle(35.2);
+        System.out.println(circl.toString());
+    //    Faculty drt =  new Faculty();
 
-        Rectangle rectangle = new Rectangle(2,4);
-        System.out.println("A rectangle " + rectangle.toString());
-        System.out.println("The area is " + rectangle.getArea());
-        System.out.println("The perimeter is " + rectangle.getPerimeter());
+        // Rectangle rectangle = new Rectangle(2,4);
+        // System.out.println("A rectangle " + rectangle.toString());
+        // System.out.println("The area is " + rectangle.getArea());
+        // System.out.println("The perimeter is " + rectangle.getPerimeter());
 
-         Circle c1 = new Circle();
+        //  Circle c1 = new Circle();
 
-         System.out.println(c1.getColor());
-         c1.printCircle();
-         System.out.println(c1.getArea());
-         System.out.println(c1.getPerimeter());
-         System.out.println(c1.getColor());
+        //  System.out.println(c1.getColor());
+        //  c1.printCircle();
+        //  System.out.println(c1.getArea());
+        //  System.out.println(c1.getPerimeter());
+        //  System.out.println(c1.getColor());
 
         // StackOfIntegers stack = new StackOfIntegers();
 
