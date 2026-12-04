@@ -3,8 +3,21 @@
 public class Main {
     public static void main(String[] args) {
 
-        Circle circl = new Circle(35.2);
-        System.out.println(circl.toString());
+        Object o = new Circle(1.0,"red",false);
+        System.out.println(o.toString());
+
+        Object r = new Rectangle();
+        System.out.println(r.toString());
+
+
+        // displayObject(new Circle(1,"red",false));
+        // displayObject(new Rectangle(1,1,"black", true));
+
+        //  Circle circl = new Circle(35.2);
+        //  System.out.println(circl);
+
+        // Person guy = new Person();
+        // System.out.println(guy);
     //    Faculty drt =  new Faculty();
 
         // Rectangle rectangle = new Rectangle(2,4);
@@ -336,6 +349,11 @@ public class Main {
         // System.out.println(cat5Name + " : Age: " + cat5Age + " Weight: " + cat5Weight);
 
 
+    }
+
+    public static void displayObject(GeometricObject object){
+        System.out.println("Created on " + object.getDateCreated() + 
+        ". Color is " + object.getColor());
     }
 
     public static void printCircle(Circle c){

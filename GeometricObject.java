@@ -33,9 +33,9 @@ public class GeometricObject{
         return dateCreated;
     }
 
-    public String toString(){
-        return "created on " + dateCreated + "\ncolor: " + color + 
-            " and filled: " + filled;
-    }
+    // public String toString(){
+    //     return "created on " + dateCreated + "\ncolor: " + color + 
+    //         " and filled: " + filled;
+    // }
 
 }
