@@ -3,11 +3,27 @@
 public class Main {
     public static void main(String[] args) {
 
-        Object o = new Circle(1.0,"red",false);
-        System.out.println(o.toString());
+        m(new GraduateStudent());
+        Object o = new Student();
+        Object p = new Circle();
+        Student s = makeStudent(o);
+        
 
-        Object r = new Rectangle();
-        System.out.println(r.toString());
+        m(o);
+        //m(new Student());
+        m(new Person());
+        m(new Object());
+        m(new Circle());
+
+        
+        // Student b = (Student) o;
+        // Student c = (Student) p;
+
+        // Object o = new Circle(1.0,"red",false);
+        // System.out.println(o.toString());
+
+        // Object r = new Rectangle();
+        // System.out.println(r.toString());
 
 
         // displayObject(new Circle(1,"red",false));
@@ -349,6 +365,19 @@ public class Main {
         // System.out.println(cat5Name + " : Age: " + cat5Age + " Weight: " + cat5Weight);
 
 
+    }
+
+    public static Student makeStudent(Object x){
+        if(x instanceof Student){
+            return (Student) x;
+        }
+        else{
+            return new Student();
+        }
+    }
+
+    public static void m(Object x){
+        System.out.println(x.toString());
     }
 
     public static void displayObject(GeometricObject object){

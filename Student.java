@@ -1,16 +1,20 @@
 import java.util.ArrayList;
 
-public class Student {
-    private Course[] courseList;
-    private Name name;
+public class Student extends Person{
+    @Override 
+    public String toString(){
+        return "Student";
+}
+    // private Course[] courseList;
+    // private Name name;
 
-    Student(String name){
-        this.name = new Name(name);
-    }
+    // Student(String name){
+    //     this.name = new Name(name);
+    // }
 
-    public void addCourse(Course c){
-        //add course here
-    }
+    // public void addCourse(Course c){
+    //     //add course here
+    // }
 
     // private int id;
     // private String name;
