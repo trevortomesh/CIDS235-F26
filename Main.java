@@ -3,17 +3,32 @@
 public class Main {
     public static void main(String[] args) {
 
-        m(new GraduateStudent());
-        Object o = new Student();
-        Object p = new Circle();
-        Student s = makeStudent(o);
+        Circle c1 = new Circle();
+        Circle c2 = new Circle();
+        Rectangle r1 = new Rectangle();
+
+        System.out.println("Is c1 and r1 equal in area? " + equalArea(c1, r1));
+        System.out.println("Is c1 and c2 equal in area? " + equalArea(c1, c2));
+
+        // GeometricObject geoOb = new GeometricObject();
+        // Circle c = new Circle();
+        // displayObject(c);
+        // Cat cat = new Cat();
+        // displayObject(cat);
+        // Rectangle r = new Rectangle();
+        // displayObject(r);
+
+        // m(new GraduateStudent());
+        // Object o = new Student();
+        // Object p = new Circle();
+        // Student s = makeStudent(o);
         
 
-        m(o);
-        //m(new Student());
-        m(new Person());
-        m(new Object());
-        m(new Circle());
+        // m(o);
+        // //m(new Student());
+        // m(new Person());
+        // m(new Object());
+        // m(new Circle());
 
         
         // Student b = (Student) o;
@@ -380,9 +395,17 @@ public class Main {
         System.out.println(x.toString());
     }
 
-    public static void displayObject(GeometricObject object){
-        System.out.println("Created on " + object.getDateCreated() + 
-        ". Color is " + object.getColor());
+    public static void displayObject(Object object){
+        if(object instanceof Circle){
+            System.out.println("Created on " + ((Circle)object).getDateCreated() + 
+            ". Color is " + ((Circle)object).getColor());
+            System.out.println("The circle area is " + ((Circle)object).getArea());
+            System.out.println("The circle diameter is " + 2*((Circle)object).getRadius());
+        }
+        else if(object instanceof Rectangle){
+            System.out.println("The rectangle area is " + ((Rectangle)object).getArea());
+        }else{System.out.println(object.toString());}
+
     }
 
     public static void printCircle(Circle c){
@@ -427,5 +450,9 @@ public class Main {
         for(int i = 0; i < circleArray.length; i++){
             System.out.println(circleArray[i] + " r: " + circleArray[i].getRadius());
         }
+    }
+
+    public static boolean equalArea(GeometricObject object1, GeometricObject object2){
+        return object1.getArea() == object2.getArea();
     }
 }
