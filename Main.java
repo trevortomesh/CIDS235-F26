@@ -3,12 +3,27 @@
 public class Main {
     public static void main(String[] args) {
 
-        Circle c1 = new Circle();
-        Circle c2 = new Circle();
-        Rectangle r1 = new Rectangle();
+        Object[] objects = {new Orange(), new Tiger(), new Chicken(), new Apple()};
 
-        System.out.println("Is c1 and r1 equal in area? " + equalArea(c1, r1));
-        System.out.println("Is c1 and c2 equal in area? " + equalArea(c1, c2));
+        for(int i = 0; i < objects.length; i++){
+            if(objects[i] instanceof Edible){
+                System.out.println(((Edible)objects[i]).howToEat());
+            }
+
+            if(objects[i] instanceof Animal){
+                System.out.println(((Animal)objects[i]).sound());
+            }
+        }
+
+        // Circle c1 = new Circle();
+        // Circle c2 = new Circle();
+        // Rectangle r1 = new Rectangle();
+
+        // System.out.println("Is c1 and r1 equal in area? " + equalArea(c1, r1));
+        // System.out.println("Is c1 and c2 equal in area? " + equalArea(c1, c2));
+
+        // Integer i = 5;
+        // System.out.println(i.longValue());
 
         // GeometricObject geoOb = new GeometricObject();
         // Circle c = new Circle();
